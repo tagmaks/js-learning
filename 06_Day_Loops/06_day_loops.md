@@ -18,17 +18,17 @@
 ![Day 5](../images/banners/day_1_6.png)
 
 - [📔 Day 6](#-day-6)
-	- [Loops](#loops)
-		- [for Loop](#for-loop)
-		- [while loop](#while-loop)
-		- [do while loop](#do-while-loop)
-		- [for of loop](#for-of-loop)
-		- [break](#break)
-		- [continue](#continue)
-	- [💻 Exercises:Day 6](#-exercisesday-6)
-		- [Exercises: Level 1](#exercises-level-1)
-		- [Exercises: Level 2](#exercises-level-2)
-		- [Exercises: Level 3](#exercises-level-3)
+  - [Loops](#loops)
+    - [for Loop](#for-loop)
+    - [while loop](#while-loop)
+    - [do while loop](#do-while-loop)
+    - [for of loop](#for-of-loop)
+    - [break](#break)
+    - [continue](#continue)
+  - [💻 Exercises:Day 6](#-exercisesday-6)
+    - [Exercises: Level 1](#exercises-level-1)
+    - [Exercises: Level 2](#exercises-level-2)
+    - [Exercises: Level 3](#exercises-level-3)
 
 # 📔 Day 6
 
@@ -472,12 +472,12 @@ for(let i = 0; i <= 5; i++){
 1. Copy countries array(Avoid mutation)
 1. Arrays are mutable. Create a copy of array which does not modify the original. Sort the copied array and store in a variable sortedCountries
 1. Sort the webTechs array and mernStack array
-1. Extract all the countries contain the word 'land' from the [countries array](https://github.com/Asabeneh/30DaysOfJavaScript/tree/master/data/countries.js) and print it as array
-1. Find the country containing the hightest number of characters in the [countries array](https://github.com/Asabeneh/30DaysOfJavaScript/tree/master/data/countries.js)
-1. Extract all the countries contain the word 'land' from the [countries array](https://github.com/Asabeneh/30DaysOfJavaScript/tree/master/data/countries.js) and print it as array
-1. Extract all the countries containing only four characters from the [countries array](https://github.com/Asabeneh/30DaysOfJavaScript/tree/master/data/countries.js) and print it as array
-1. Extract all the countries containing two or more words from the [countries array](https://github.com/Asabeneh/30DaysOfJavaScript/tree/master/data/countries.js) and print it as array
-1. Reverse the [countries array](https://github.com/Asabeneh/30DaysOfJavaScript/tree/master/data/countries.js) and capitalize each country and stored it as an array
+1. Extract all the countries contain the word 'land' from the [countries array](../data/countries.js) and print it as array
+1. Find the country containing the hightest number of characters in the [countries array](../data/countries.js)
+1. Extract all the countries contain the word 'land' from the [countries array](../data/countries.js) and print it as array
+1. Extract all the countries containing only four characters from the [countries array](../data/countries.js) and print it as array
+1. Extract all the countries containing two or more words from the [countries array](../data/countries.js) and print it as array
+1. Reverse the [countries array](../data/countries.js) and capitalize each country and stored it as an array
 
 🎉 CONGRATULATIONS ! 🎉
 

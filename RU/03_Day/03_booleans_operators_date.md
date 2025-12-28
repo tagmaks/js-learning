@@ -14,7 +14,7 @@
 
 </div>
 
-[<< День 2](https://github.com/Asabeneh/30DaysOfJavaScript/blob/master/02_Day/02_day_data_types.md) | [Day 4 >>](https://github.com/Asabeneh/30DaysOfJavaScript/blob/master/04_Day/04_day_conditionals.md)
+[<< День 2](../02_Day/02_day_data_types.md) | [Day 4 >>](../04_Day/04_day_conditionals.md)
 
 ![Thirty Days Of JavaScript](../images/banners/day_1_3.png)
 
@@ -646,4 +646,4 @@ console.log(`${date}/${month}/${year} ${hours}:${minutes}`); // 4/1/2020 0:56
 
 🎉 ПОЗДРАВЛЯЕМ! 🎉
 
-[<< День 2](https://github.com/Asabeneh/30DaysOfJavaScript/blob/master/RU/02_Day/02_day_data_types.md) | [День 4 >>](https://github.com/Asabeneh/30DaysOfJavaScript/blob/master/RU/04_Day/04_day_conditionals.md)
+[<< День 2](../../RU/02_Day/02_day_data_types.md) | [День 4 >>](../../RU/04_Day/04_day_conditionals.md)

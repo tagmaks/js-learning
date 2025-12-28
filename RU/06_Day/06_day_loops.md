@@ -14,7 +14,7 @@
 
 </div>
 
-[<< День 5](https://github.com/Asabeneh/30DaysOfJavaScript/blob/master/RU/05_Day/05_day_arrays.md) | [День 7 >>](https://github.com/Asabeneh/30DaysOfJavaScript/blob/master/RU/07_Day/07_day_functions.md)
+[<< День 5](../../RU/05_Day/05_day_arrays.md) | [День 7 >>](../../RU/07_Day/07_day_functions.md)
 
 ![Day 5](../images/banners/day_1_6.png)
 
@@ -431,13 +431,13 @@ const mernStack = ["MongoDB", "Express", "React", "Node"];
 1. Скопируйте массив стран (избегайте мутаций)
 2. Массивы изменчивы. Создайте копию массива, которая не изменяет оригинал. Сортировать скопированный массив и сохранить в переменной _sortedCountries_
 3. Отсортируйте массив `webTechs` и массив `mernStack`
-4. Извлеките все страны содержащие слово 'land' в [массив стран](https://github.com/Asabeneh/30DaysOfJavaScript/tree/master/data/countries.js) и распечатайте его как массив
-5. Найдите страну, содержащую наибольшее количество символов в [массиве стран](https://github.com/Asabeneh/30DaysOfJavaScript/tree/master/data/countries.js)
-6. Извлеките все страны содержащие слово 'land' from the [массив стран](https://github.com/Asabeneh/30DaysOfJavaScript/tree/master/data/countries.js) и распечатайте его как массив
-7. Извлеките все страны, содержащие только четыре символа из [массива стран](https://github.com/Asabeneh/30DaysOfJavaScript/tree/master/data/countries.js) и распечатайте его как массив
-8. Извлеките все страны, содержащие два или более слов из [массив стран](https://github.com/Asabeneh/30DaysOfJavaScript/tree/master/data/countries.js) и распечатайте его как массив
-9. Разверните [массив стран](https://github.com/Asabeneh/30DaysOfJavaScript/tree/master/data/countries.js) и примените метод capitalize для каждой страны, храня его в виде массива
+4. Извлеките все страны содержащие слово 'land' в [массив стран](../data/countries.js) и распечатайте его как массив
+5. Найдите страну, содержащую наибольшее количество символов в [массиве стран](../data/countries.js)
+6. Извлеките все страны содержащие слово 'land' from the [массив стран](../data/countries.js) и распечатайте его как массив
+7. Извлеките все страны, содержащие только четыре символа из [массива стран](../data/countries.js) и распечатайте его как массив
+8. Извлеките все страны, содержащие два или более слов из [массив стран](../data/countries.js) и распечатайте его как массив
+9. Разверните [массив стран](../data/countries.js) и примените метод capitalize для каждой страны, храня его в виде массива
 
 🎉 ПОЗДРАВЛЯЕМ ! 🎉
 
-[<< День 5](https://github.com/Asabeneh/30DaysOfJavaScript/blob/master/RU/05_Day/05_day_arrays.md) | [День 7 >>](https://github.com/Asabeneh/30DaysOfJavaScript/blob/master/RU/07_Day/07_day_functions.md)
+[<< День 5](../../RU/05_Day/05_day_arrays.md) | [День 7 >>](../../RU/07_Day/07_day_functions.md)

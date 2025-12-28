@@ -14,7 +14,7 @@
 
 </div>
 
-[<< День 4](https://github.com/Asabeneh/30DaysOfJavaScript/blob/master/RU/04_Day/04_day_conditionals.md) | [День 6 >>](https://github.com/Asabeneh/30DaysOfJavaScript/blob/master/RU/06_Day/06_day_loops.md)
+[<< День 4](../../RU/04_Day/04_day_conditionals.md) | [День 6 >>](../../RU/06_Day/06_day_loops.md)
 
 ![День 5](../images/banners/day_1_5.png)
 
@@ -778,11 +778,11 @@ const webTechs = [
    - Найти диапазон возрастов (максимум минус мин)
    - Сравните значения (минимум - среднее) и (максимум - среднее), используйте метод `abs()`
 
-     1. Разделите первые десять стран из [массива стран](https://github.com/Asabeneh/30DaysOfJavaScript/tree/master/data/countries.js)
+     1. Разделите первые десять стран из [массива стран](../data/countries.js)
 
-2. Найдите среднюю страну (страны) в [массиве стран](https://github.com/Asabeneh/30DaysOfJavaScript/tree/master/data/countries.js)
+2. Найдите среднюю страну (страны) в [массиве стран](../data/countries.js)
 3. Разделите массив стран на два равных массива, если он четный. Если массив стран не является четным, еще одна страна для первой половины.
 
 🎉 ПОЗДРАВЛЯЕМ ! 🎉
 
-[<< День 4](https://github.com/Asabeneh/30DaysOfJavaScript/blob/master/RU/04_Day/04_day_conditionals.md) | [День 6 >>](https://github.com/Asabeneh/30DaysOfJavaScript/blob/master/RU/06_Day/06_day_loops.md)
+[<< День 4](../../RU/04_Day/04_day_conditionals.md) | [День 6 >>](../../RU/06_Day/06_day_loops.md)

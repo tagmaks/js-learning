@@ -14,7 +14,7 @@
 
 </div>
 
-[<< День 3](https://github.com/Asabeneh/30DaysOfJavaScript/blob/master/RU/03_Day/03_booleans_operators_date.md) | [День 5 >>](https://github.com/Asabeneh/30DaysOfJavaScript/blob/master/RU/05_Day/05_day_arrays.md)
+[<< День 3](../../RU/03_Day/03_booleans_operators_date.md) | [День 5 >>](../../RU/05_Day/05_day_arrays.md)
 
 ![Thirty Days Of JavaScript](../images/banners/day_1_4.png)
 
@@ -347,4 +347,4 @@ isRaining
 
 🎉 ПОЗДРАВЛЯЕМ ! 🎉
 
-[<< День 3](https://github.com/Asabeneh/30DaysOfJavaScript/blob/master/RU/03_Day/03_booleans_operators_date.md) | [День 5 >>](https://github.com/Asabeneh/30DaysOfJavaScript/blob/master/RU/05_Day/05_day_arrays.md)
+[<< День 3](../../RU/03_Day/03_booleans_operators_date.md) | [День 5 >>](../../RU/05_Day/05_day_arrays.md)

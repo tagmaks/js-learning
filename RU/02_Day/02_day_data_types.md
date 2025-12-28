@@ -14,7 +14,7 @@
 
 </div>
 
-[<< День 1](https://github.com/Asabeneh/30DaysOfJavaScript/blob/master/RU/README.md) | [День 3 >>](https://github.com/Asabeneh/30DaysOfJavaScript/blob/master/RU/03_Day/03_booleans_operators_date.md)
+[<< День 1](../../RU/README.md) | [День 3 >>](../../RU/03_Day/03_booleans_operators_date.md)
 
 ![Thirty Days Of JavaScript](../images/banners/day_1_2.png)
 
@@ -970,4 +970,4 @@ console.log(numInt); // 9
 
 🎉 ПОЗДРАВЛЯЕМ! 🎉
 
-[<< День 1](https://github.com/Asabeneh/30DaysOfJavaScript/blob/master/RU/readMe.md) | [День 3 >>](https://github.com/Asabeneh/30DaysOfJavaScript/blob/master/RU/03_Day/03_booleans_operators_date.md)
+[<< День 1](../../RU/readMe.md) | [День 3 >>](../../RU/03_Day/03_booleans_operators_date.md)
